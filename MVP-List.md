@@ -7,7 +7,7 @@
 
 * CRUD listing for businesses
 * CRUD available food items to business' menu
-* View business pages
+* View business pages owned by other users
 
 ### Search
 
