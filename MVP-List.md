@@ -12,7 +12,6 @@
 ### Search
 
 * Browse businesses by food item search (filters: business type, hours open)
-* Enter address to find local recommendations (google API)
 
 ### Reviews
 
@@ -23,3 +22,4 @@
 
 * Categories by food-type offered
 * Add food items to cart
+* Enter address to find local recommendations (google API/PostGIS)
