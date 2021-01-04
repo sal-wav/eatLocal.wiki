@@ -7,11 +7,11 @@
 
 * CRUD listing for businesses
 * CRUD available food items to business' menu
-* View business pages owned by other users
+* View listings for businesses owned by other users
 
 ### Search
 
-* Browse businesses by food item search
+* Browse businesses by food item search (filters: business type, hours open)
 * Enter address to find local recommendations (google API)
 
 ### Reviews
