@@ -1,7 +1,7 @@
 ### Users
 
 * User can sign up, log in, log out
-* Login in as demo user
+* Log in as demo user
 
 ### Food Businesses (local restaurant/corner store)
 
