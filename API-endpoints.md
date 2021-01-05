@@ -22,5 +22,6 @@
 
 ### Reviews
 
-* POST /api/review
+* POST /api/review/
 * GET, PATCH, DELETE /api/review/id
+* GET /api/review/biz/bizId (all reviews for a biz)
