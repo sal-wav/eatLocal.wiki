@@ -6,16 +6,16 @@
 ### Food Businesses (local restaurant/corner store)
 
 * User can create/update/delete listing for businesses
-* User can create/update/delete food items on their business' menu
+* User can create/update/delete food items on their business' page
 * User can view listings for businesses owned by other users
 
 ### Search
 
-* Users can search for businesses by: name, menu items, hours open
+* Users can search for businesses by: name, food items, hours open
 
 ### Reviews
 
-* Users can create/update/delete 0-5 star reviews on business or menu item
+* Users can create/update/delete 0-5 star reviews on business
 
 ### Stretch Goals
 * Categories by food-type offered
