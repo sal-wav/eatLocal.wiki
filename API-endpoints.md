@@ -25,3 +25,10 @@
 * GET, POST /api/review/
 * GET, PATCH, DELETE /api/review/reviewId
 * GET /api/review/biz/bizId (all reviews for a biz)
+
+### Features ?
+
+* GET, POST /api/feat/
+* GET, PATCH /api/feat/featId
+* GET /api/feat/biz/bizId
+
