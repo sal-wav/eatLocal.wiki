@@ -8,20 +8,20 @@
 ### Users
 
 * GET /api/users
-* GET /api/users/id
+* GET /api/users/userId
 
 ### Businesses
 
 * GET, POST /api/biz
-* GET, PATCH, DELETE /api/biz/id
+* GET, PATCH, DELETE /api/biz/bizId
 
 ### Food Items
 
 * GET, POST /api/food
-* GET, PATCH, DELETE /api/food/id
+* GET, PATCH, DELETE /api/food/foodId
 
 ### Reviews
 
-* POST /api/review/
-* GET, PATCH, DELETE /api/review/id
+* GET, POST /api/review/
+* GET, PATCH, DELETE /api/review/reviewId
 * GET /api/review/biz/bizId (all reviews for a biz)
