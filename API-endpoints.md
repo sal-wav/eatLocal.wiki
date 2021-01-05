@@ -3,7 +3,6 @@
 * GET /api/auth/login
 * GET /api/auth/logout
 * POST /api/auth/signup
-* GET /api/auth/unauthorized
 
 ### Users
 
@@ -18,7 +17,7 @@
 ### Food Items
 
 * GET, POST /api/food
-* GET, PATCH, DELETE /api/food/foodId
+* GET, PATCH, DELETE /api/biz/bizId/food/foodId
 
 ### Reviews
 
@@ -26,9 +25,9 @@
 * GET, PATCH, DELETE /api/review/reviewId
 * GET /api/review/biz/bizId (all reviews for a biz)
 
-### Features ?
+### Features
 
 * GET, POST /api/feat/
-* GET, PATCH /api/feat/featId
+* GET, PATCH /api/biz/bizId/feat/featId
 * GET /api/feat/biz/bizId
 
