@@ -18,8 +18,8 @@
 * Users can create/update/delete 0-5 star reviews on business or menu item
 
 ### Stretch Goals
-
 * Categories by food-type offered
+* User page
 * Optional comment on reviews
 * Add food items to cart
 * Enter address to find local recommendations (google API/PostGIS)
