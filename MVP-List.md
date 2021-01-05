@@ -1,25 +1,25 @@
 ### Users
 
-* Log in and Sign up
+* User can sign up, log in, log out
 * Login in as demo user
 
 ### Food Businesses (local restaurant/corner store)
 
-* CRUD listing for businesses
-* CRUD available food items to business' menu
-* View listings for businesses owned by other users
+* User can create/update/delete listing for businesses
+* User can create/update/delete food items on their business' menu
+* User can view listings for businesses owned by other users
 
 ### Search
 
-* Browse businesses by food item search (filters: business type, hours open)
+* Users can search for businesses by: name, menu items, hours open
 
 ### Reviews
 
-* Users can CRUD 0-5 star reviews on business or food item
-* Optional comment on reviews
+* Users can create/update/delete 0-5 star reviews on business or menu item
 
 ### Stretch Goals
 
 * Categories by food-type offered
+* Optional comment on reviews
 * Add food items to cart
 * Enter address to find local recommendations (google API/PostGIS)
