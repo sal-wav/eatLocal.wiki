@@ -8,17 +8,20 @@
 * User can create/update/delete listing for businesses
 * User can create/update/delete food items on their business' page
 * User can view a feed of business previews
-* User can view business pages (displays food items and reviews)
+* User can view business pages (displays food items, categories, features)
 
 ### Search
 
-* Users can search for businesses by: name, food items, hours open
-
-### Reviews
-
-* Users can create/update/delete 0-5 star reviews on business pages
+* Users can search for businesses by: name, food items
 
 ### Stretch Goals
+
+_### Reviews_
+
+_* Users can create/update/delete 0-5 star reviews on business pages_
+
+_Filtered search by hours open, categories, features_
+
 * Categories by food-type offered
 * User page
 * Optional comment on reviews
